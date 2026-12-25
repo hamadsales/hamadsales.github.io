@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hamadsales.leis",
+      "sha256_cert_fingerprints": ["E9:92:EC:29:3C:33:69:D8:64:5A:FE:C8:C5:B7:C2:F4:1F:C9:D8:C5:C1:65:82:56:79:4F:06:DC:AB:8D:49:3E"]
+    }
+  }
+]
